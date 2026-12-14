@@ -1,0 +1,6 @@
+gene,representative_transcript,selection_status,cds_available
+SNCA,,Needs NCBI MANE/RefSeq Select verification,False
+LRRK2,,Needs NCBI MANE/RefSeq Select verification,False
+PRKN,,Needs NCBI MANE/RefSeq Select verification,False
+PINK1,,Needs NCBI MANE/RefSeq Select verification,False
+PARK7,,Needs NCBI MANE/RefSeq Select verification,False

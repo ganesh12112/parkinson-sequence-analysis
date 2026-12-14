@@ -1,0 +1,11 @@
+gene,accession,length,description
+SNCA,NC_000004.12,114206,NC_000004.12:c89838304-89724099 SNCA [organism=Homo sapiens] [GeneID=6622] [chromosome=4]
+SNCA,NC_060928.1,114176,NC_060928.1:c93169553-93055378 SNCA [organism=Homo sapiens] [GeneID=6622] [chromosome=4]
+LRRK2,NC_000012.12,144289,NC_000012.12:40224997-40369285 LRRK2 [organism=Homo sapiens] [GeneID=120892] [chromosome=12]
+LRRK2,NC_060936.1,144068,NC_060936.1:40177355-40321422 LRRK2 [organism=Homo sapiens] [GeneID=120892] [chromosome=12]
+PARK7,NC_000001.11,23795,NC_000001.11:7961711-7985505 PARK7 [organism=Homo sapiens] [GeneID=11315] [chromosome=1]
+PINK1,NC_000001.11,18054,NC_000001.11:20633458-20651511 PINK1 [organism=Homo sapiens] [GeneID=65018] [chromosome=1]
+PARK7,NC_060925.1,23770,NC_060925.1:7492675-7516444 PARK7 [organism=Homo sapiens] [GeneID=11315] [chromosome=1]
+PINK1,NC_060925.1,18058,NC_060925.1:20459649-20477706 PINK1 [organism=Homo sapiens] [GeneID=65018] [chromosome=1]
+PRKN,NC_000006.12,1380350,NC_000006.12:c162727766-161347417 PRKN [organism=Homo sapiens] [GeneID=5071] [chromosome=6]
+PRKN,NC_060930.1,1384985,NC_060930.1:c164090895-162705911 PRKN [organism=Homo sapiens] [GeneID=5071] [chromosome=6]
